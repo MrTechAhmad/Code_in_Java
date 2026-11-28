@@ -1,0 +1,5 @@
+P001,Ali Hassan,45,Cardiology,5,2500,1800,3200,1500,2000
+P002,Ayesha Malik,32,Neurology,3,4500,3200,2800
+P003,Imran Sheikh,58,Orthopedics,4,1200,1500,1800,2200
+P004,Sana Farooq,28,General,2,800,650
+P005,Kashif Raza,67,Cardiology,6,3500,4200,2800,3100,2900,3800
